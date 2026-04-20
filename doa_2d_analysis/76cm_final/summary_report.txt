@@ -1,0 +1,56 @@
+Session: doa_2d_analysis\76cm_final
+Ranking metric: lower MAE is better; MSE/RMSE/STD/compute shown for context.
+
+Best algorithm by geometry
+- FULL7: XCORR_SCAN (MAE=0.93 deg, MSE=2.35 deg^2, RMSE=1.53 deg, STD=1.52 deg, mean compute=86.75 ms)
+- TRIANGLE3: SRP_PHAT_SCAN (MAE=1.54 deg, MSE=4.39 deg^2, RMSE=2.09 deg, STD=2.06 deg, mean compute=3.10 ms)
+- RECT4: XCORR_LS (MAE=1.04 deg, MSE=3.47 deg^2, RMSE=1.86 deg, STD=1.81 deg, mean compute=12.53 ms)
+
+Algorithm ranking within each geometry
+FULL7:
+  #1 XCORR_SCAN on FULL7: MAE=0.93 deg, MSE=2.35 deg^2, RMSE=1.53 deg, STD=1.52 deg, mean compute=86.75 ms
+  #2 SRP_PHAT_SCAN on FULL7: MAE=1.28 deg, MSE=3.30 deg^2, RMSE=1.82 deg, STD=1.61 deg, mean compute=19.47 ms
+  #3 GCC_PHAT_SCAN on FULL7: MAE=1.28 deg, MSE=3.30 deg^2, RMSE=1.82 deg, STD=1.61 deg, mean compute=20.21 ms
+  #4 BEAMFORM on FULL7: MAE=4.08 deg, MSE=35.28 deg^2, RMSE=5.94 deg, STD=4.63 deg, mean compute=4.44 ms
+  #5 XCORR_LS on FULL7: MAE=4.55 deg, MSE=82.86 deg^2, RMSE=9.10 deg, STD=8.39 deg, mean compute=24.79 ms
+  #6 MUSIC on FULL7: MAE=8.08 deg, MSE=81.43 deg^2, RMSE=9.02 deg, STD=4.13 deg, mean compute=4.83 ms
+TRIANGLE3:
+  #1 SRP_PHAT_SCAN on TRIANGLE3: MAE=1.54 deg, MSE=4.39 deg^2, RMSE=2.09 deg, STD=2.06 deg, mean compute=3.10 ms
+  #2 GCC_PHAT_SCAN on TRIANGLE3: MAE=1.54 deg, MSE=4.39 deg^2, RMSE=2.09 deg, STD=2.06 deg, mean compute=3.46 ms
+  #3 XCORR_LS on TRIANGLE3: MAE=1.73 deg, MSE=19.88 deg^2, RMSE=4.46 deg, STD=4.43 deg, mean compute=8.16 ms
+  #4 BEAMFORM on TRIANGLE3: MAE=3.77 deg, MSE=39.24 deg^2, RMSE=6.26 deg, STD=5.54 deg, mean compute=3.08 ms
+  #5 MUSIC on TRIANGLE3: MAE=7.24 deg, MSE=194.78 deg^2, RMSE=13.96 deg, STD=12.63 deg, mean compute=3.22 ms
+  #6 XCORR_SCAN on TRIANGLE3: MAE=10.18 deg, MSE=276.21 deg^2, RMSE=16.62 deg, STD=16.46 deg, mean compute=12.40 ms
+RECT4:
+  #1 XCORR_LS on RECT4: MAE=1.04 deg, MSE=3.47 deg^2, RMSE=1.86 deg, STD=1.81 deg, mean compute=12.53 ms
+  #2 XCORR_SCAN on RECT4: MAE=3.59 deg, MSE=26.23 deg^2, RMSE=5.12 deg, STD=5.05 deg, mean compute=24.68 ms
+  #3 SRP_PHAT_SCAN on RECT4: MAE=4.31 deg, MSE=24.36 deg^2, RMSE=4.94 deg, STD=4.87 deg, mean compute=5.86 ms
+  #4 GCC_PHAT_SCAN on RECT4: MAE=4.31 deg, MSE=24.36 deg^2, RMSE=4.94 deg, STD=4.87 deg, mean compute=6.19 ms
+  #5 BEAMFORM on RECT4: MAE=5.18 deg, MSE=72.00 deg^2, RMSE=8.49 deg, STD=7.97 deg, mean compute=3.38 ms
+  #6 MUSIC on RECT4: MAE=7.00 deg, MSE=196.93 deg^2, RMSE=14.03 deg, STD=12.86 deg, mean compute=3.62 ms
+
+Geometry ranking within each algorithm
+GCC_PHAT_SCAN:
+  #1 GCC_PHAT_SCAN on FULL7: MAE=1.28 deg, MSE=3.30 deg^2, RMSE=1.82 deg, STD=1.61 deg, mean compute=20.21 ms
+  #2 GCC_PHAT_SCAN on TRIANGLE3: MAE=1.54 deg, MSE=4.39 deg^2, RMSE=2.09 deg, STD=2.06 deg, mean compute=3.46 ms
+  #3 GCC_PHAT_SCAN on RECT4: MAE=4.31 deg, MSE=24.36 deg^2, RMSE=4.94 deg, STD=4.87 deg, mean compute=6.19 ms
+SRP_PHAT_SCAN:
+  #1 SRP_PHAT_SCAN on FULL7: MAE=1.28 deg, MSE=3.30 deg^2, RMSE=1.82 deg, STD=1.61 deg, mean compute=19.47 ms
+  #2 SRP_PHAT_SCAN on TRIANGLE3: MAE=1.54 deg, MSE=4.39 deg^2, RMSE=2.09 deg, STD=2.06 deg, mean compute=3.10 ms
+  #3 SRP_PHAT_SCAN on RECT4: MAE=4.31 deg, MSE=24.36 deg^2, RMSE=4.94 deg, STD=4.87 deg, mean compute=5.86 ms
+XCORR_SCAN:
+  #1 XCORR_SCAN on FULL7: MAE=0.93 deg, MSE=2.35 deg^2, RMSE=1.53 deg, STD=1.52 deg, mean compute=86.75 ms
+  #2 XCORR_SCAN on RECT4: MAE=3.59 deg, MSE=26.23 deg^2, RMSE=5.12 deg, STD=5.05 deg, mean compute=24.68 ms
+  #3 XCORR_SCAN on TRIANGLE3: MAE=10.18 deg, MSE=276.21 deg^2, RMSE=16.62 deg, STD=16.46 deg, mean compute=12.40 ms
+XCORR_LS:
+  #1 XCORR_LS on RECT4: MAE=1.04 deg, MSE=3.47 deg^2, RMSE=1.86 deg, STD=1.81 deg, mean compute=12.53 ms
+  #2 XCORR_LS on TRIANGLE3: MAE=1.73 deg, MSE=19.88 deg^2, RMSE=4.46 deg, STD=4.43 deg, mean compute=8.16 ms
+  #3 XCORR_LS on FULL7: MAE=4.55 deg, MSE=82.86 deg^2, RMSE=9.10 deg, STD=8.39 deg, mean compute=24.79 ms
+BEAMFORM:
+  #1 BEAMFORM on TRIANGLE3: MAE=3.77 deg, MSE=39.24 deg^2, RMSE=6.26 deg, STD=5.54 deg, mean compute=3.08 ms
+  #2 BEAMFORM on FULL7: MAE=4.08 deg, MSE=35.28 deg^2, RMSE=5.94 deg, STD=4.63 deg, mean compute=4.44 ms
+  #3 BEAMFORM on RECT4: MAE=5.18 deg, MSE=72.00 deg^2, RMSE=8.49 deg, STD=7.97 deg, mean compute=3.38 ms
+MUSIC:
+  #1 MUSIC on RECT4: MAE=7.00 deg, MSE=196.93 deg^2, RMSE=14.03 deg, STD=12.86 deg, mean compute=3.62 ms
+  #2 MUSIC on TRIANGLE3: MAE=7.24 deg, MSE=194.78 deg^2, RMSE=13.96 deg, STD=12.63 deg, mean compute=3.22 ms
+  #3 MUSIC on FULL7: MAE=8.08 deg, MSE=81.43 deg^2, RMSE=9.02 deg, STD=4.13 deg, mean compute=4.83 ms
