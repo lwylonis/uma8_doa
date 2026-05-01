@@ -5,6 +5,7 @@ __pycache__/
 
 doa_2d_analysis/
 presentation_assets/
+ECE_4811_Final_Report/
 ECE_4811_Final_Report/old_reports/
 
 Evaluating Acoustic Source Cues Across Microphone Array Geometries.pdf
@@ -14,14 +15,3 @@ plot_derek_vs_leo_pink_noise.py
 render_presentation_equations.ps1
 uma8_geometry_2d.png
 uma8_raw_8ch.wav
-
-ECE_4811_Final_Report/*.aux
-ECE_4811_Final_Report/*.bbl
-ECE_4811_Final_Report/*.blg
-ECE_4811_Final_Report/*.fdb_latexmk
-ECE_4811_Final_Report/*.fls
-ECE_4811_Final_Report/*.log
-ECE_4811_Final_Report/*.out
-ECE_4811_Final_Report/*.pdf
-ECE_4811_Final_Report/*.synctex.gz
-ECE_4811_Final_Report/*.toc
