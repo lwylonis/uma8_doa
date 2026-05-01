@@ -87,10 +87,8 @@ def main():
         return
 
     print("\nUMA-8 microphone health check")
-    print("This test has two phases:")
-    print("1. Stay quiet for a few seconds so the script can measure the noise floor.")
-    print("2. Make a clear broadband sound near the array, like speaking, clapping, or keys jingling.")
-    print("For a stronger directional check, move the sound source around the array between runs.")
+    print("1. Record room silence.")
+    print("2. Record a short broadband sound near the array.")
 
     input("\nPress Enter to start the silence phase...")
     silence = record_window(device_index, RECORD_SEC, "Silence phase: keep the room as quiet as practical.")
@@ -126,17 +124,11 @@ def main():
         )
 
     print("\nInterpretation:")
-    print("- 'ok' means the mic level looks broadly consistent with the others during the active phase.")
-    print("- 'weak' means the channel responded, but much less than the median mic.")
-    print("- 'not responding much' means the active sound barely rose above the silence floor.")
-    print("- 'very low / dead?' means the channel stayed extremely small and may be disconnected or muted.")
-    print("- 'much hotter than others' means the channel may have unusual gain, placement, or noise.")
-
-    print("\nWhat to do:")
-    print("1. First run the test with the room quiet, then make a clap or speak near the array.")
-    print("2. If one mic looks dead or weak, repeat with the sound source close to that side of the array.")
-    print("3. If all mics are similar and respond clearly above silence, the array is probably healthy.")
-    print("4. If levels are all over the place, verify device mode, wiring, and whether the source location biased one side.")
+    print("- ok: level is in family with the other mics")
+    print("- weak: responds, but well below the median mic")
+    print("- not responding much: active sound barely rose above silence")
+    print("- very low / dead?: channel may be disconnected or muted")
+    print("- much hotter than others: unusual gain, placement, or noise")
 
 
 if __name__ == "__main__":

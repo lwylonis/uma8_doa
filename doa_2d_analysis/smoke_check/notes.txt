@@ -1,9 +1,0 @@
-synthetic_smoke_session=true
-sample_rate_hz=48000
-block_size=4096
-samples_per_angle=5
-angles_deg=-150.0, -90.0, -30.0, +30.0, +90.0, +150.0
-noise_std=0.01
-source_band_hz=500.0,4500.0
-seed=1234
-model=far_field_in_plane_broadband_frequency_domain_fractional_delay
